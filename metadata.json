@@ -1,0 +1,6 @@
+{
+  "name": "CoreBank PL/SQL",
+  "description": "University practical banking web application backed by Oracle Database and PL/SQL packages, triggers, and portable Docker setup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
